@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a lesson with Antonio · Online Maths &amp; Chemistry tutoring</title>
+  <meta name="description" content="Online GCSE and A level Maths, Further Maths and Chemistry tutoring with Antonio. Book a free 15-minute intro call. Times are shown in your own time zone.">
+  <meta property="og:title" content="Book a lesson with Antonio: Maths & Chemistry tutor">
+  <meta property="og:description" content="Online GCSE & A level Maths, Further Maths and Chemistry. Book a free intro call in your own time zone.">
+  <meta property="og:image" content="assets/antonio.webp">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top"><span class="brand-dot"></span>Antonio <span class="brand-sub">Maths &amp; Chemistry tutor</span></a>
+      <nav class="nav">
+        <a href="#courses">Courses</a>
+        <a href="#prices">Prices</a>
+        <a href="#times">Times</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-small" href="#book">Book</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <div class="stripes"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="eyebrow" id="hero-eyebrow">Online tutoring · wherever you are</p>
+          <h1>Feel confident in Maths &amp; Chemistry</h1>
+          <p class="lead">One-to-one online lessons for GCSE, A level and Further Maths, built on complete courses for the Edexcel and AQA specifications.</p>
+          <p class="tags">GCSE <span>·</span> A LEVEL <span>·</span> FURTHER MATHS</p>
+          <div class="cta-row">
+            <a class="btn btn-gold" href="#book" data-pick="intro">Book a free 15-min intro call</a>
+            <a class="btn btn-ghost" href="#prices">See prices</a>
+          </div>
+          <p class="clock" id="hero-clock" aria-live="polite"></p>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/antonio.webp" alt="Photo of Antonio, Maths and Chemistry tutor" width="300" height="300">
+        </div>
+      </div>
+    </section>
+
+    <!-- TIME ZONE BAR (sticky) -->
+    <div class="tzbar" id="tzbar">
+      <div class="wrap tzbar-inner">
+        <label for="tz-select">Showing times for</label>
+        <select id="tz-select" aria-label="Your time zone"></select>
+        <label for="cur-select" class="cur-label">Prices in</label>
+        <select id="cur-select" aria-label="Currency for price estimates"></select>
+      </div>
+    </div>
+
+    <!-- COURSES -->
+    <section id="courses" class="section">
+      <div class="wrap">
+        <h2>Courses</h2>
+        <p class="section-lead">Every lesson follows the same clear pattern: key ideas, a worked example explaining every step, then graded practice with full answers.</p>
+        <div class="course-grid" id="course-grid"></div>
+      </div>
+    </section>
+
+    <!-- PRICES -->
+    <section id="prices" class="section section-alt">
+      <div class="wrap">
+        <h2>Prices</h2>
+        <p class="section-lead">Lessons are 60 minutes, charged in British pounds (GBP). <span id="fx-note"></span></p>
+        <div class="price-grid" id="price-grid"></div>
+        <p class="fineprint">Your first conversation is a free 15-minute intro call. No payment is taken when you book: you'll receive an invoice in GBP after the lesson.</p>
+      </div>
+    </section>
+
+    <!-- TIMES -->
+    <section id="times" class="section">
+      <div class="wrap">
+        <h2>Teaching times in <span id="times-zone-name">your time zone</span></h2>
+        <p class="section-lead" id="times-lead"></p>
+        <div class="times-table" id="times-table" role="table" aria-label="Weekly teaching hours"></div>
+        <p class="fineprint">Exact free slots are shown in the booking calendar below. Times update automatically when clocks change for daylight saving.</p>
+      </div>
+    </section>
+
+    <!-- BOOK -->
+    <section id="book" class="section section-alt">
+      <div class="wrap">
+        <h2>Book</h2>
+        <ol class="steps">
+          <li>
+            <h3><span class="stepnum">1</span> What would you like to book?</h3>
+            <div class="choice-grid" id="type-choices" role="radiogroup" aria-label="Booking type"></div>
+          </li>
+          <li>
+            <h3><span class="stepnum">2</span> Which course?</h3>
+            <div class="choice-grid course-choices" id="course-choices" role="radiogroup" aria-label="Course"></div>
+          </li>
+          <li>
+            <h3><span class="stepnum">3</span> Pick a time</h3>
+            <div class="summary" id="summary"></div>
+            <div id="cal-area" class="cal-area"></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section">
+      <div class="wrap">
+        <h2>How lessons work</h2>
+        <div class="how-grid">
+          <div class="how"><b>1</b><h3>Book online</h3><p>Choose a time in your own time zone. You'll get a confirmation email straight away.</p></div>
+          <div class="how"><b>2</b><h3>Join online</h3><p>Lessons run on <span id="platforms">Zoom or ClassIn</span>. Your link arrives with the confirmation.</p></div>
+          <div class="how"><b>3</b><h3>Learn step by step</h3><p>Key ideas, worked examples and exam-style practice, targeted at what you need.</p></div>
+          <div class="how"><b>4</b><h3>Pay after</h3><p>An invoice in GBP follows the lesson. The intro call is free.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section-alt">
+      <div class="wrap narrow">
+        <h2>Questions</h2>
+        <details><summary>Which time zone are the booking times in?</summary>
+          <p>The calendar detects your time zone automatically and shows every slot in your local time. You can change it in the calendar if needed. Your confirmation email shows the time in your zone too.</p></details>
+        <details><summary>How do I pay?</summary>
+          <p>Nothing is paid when you book. After each lesson (or at the start of a lesson block) you'll receive an invoice in GBP with payment details. Local-currency amounts on this page are estimates only; the final amount depends on your bank's exchange rate.</p></details>
+        <details><summary>How do lesson blocks work?</summary>
+          <p>Choose a 5- or 10-lesson block above and book your first lesson. The block is invoiced up front at the discounted price, and you book the remaining lessons whenever suits you.</p></details>
+        <details><summary>Can I reschedule or cancel?</summary>
+          <p>Yes. Your confirmation email includes links to reschedule or cancel. Please give as much notice as you can.</p></details>
+        <details><summary>What do I need for a lesson?</summary>
+          <p>A computer or tablet with a stable internet connection, <span class="platforms-inline">Zoom or ClassIn</span>, and ideally a pen and paper or a drawing tablet. Have your exam board and any recent work ready.</p></details>
+        <details><summary>My school follows a different syllabus. Can you still help?</summary>
+          <p>Book the free intro call and tell me your syllabus. We'll talk through what you're studying and whether lessons are a good fit.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-title">Contact me for more information</p>
+        <p><span class="k">Email</span> <a id="c-email" href="#"></a></p>
+        <p><span class="k">Phone</span> <a id="c-phone" href="#"></a></p>
+      </div>
+      <p class="footer-note">Independent tutor. Course materials are my own and are not produced or endorsed by Pearson or AQA.</p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
